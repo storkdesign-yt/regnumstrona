@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGNUM - FiveM RolePlay</title>
+    <meta name="description" content="Najlepszy polski serwer FiveM RolePlay. Dołącz do nas i przeżyj niesamowitą przygodę w Los Santos!">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">R</div>
+                <div class="logo-text">
+                    <span class="logo-name">REGNUM</span>
+                    <span class="logo-subtitle">FIVEM ROLEPLAY</span>
+                </div>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="#start" class="nav-link active">START</a>
+                <a href="#o-nas" class="nav-link">O NAS</a>
+                <a href="#systemy" class="nav-link">SYSTEMY</a>
+                <a href="#podania" class="nav-link">PODANIA</a>
+                <a href="#giveaway" class="nav-link">GIVEAWAY</a>
+                <a href="#changelog" class="nav-link">CHANGELOG</a>
+                <a href="#regulamin" class="nav-link">REGULAMIN</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="https://discord.gg/regnum" class="btn-discord" target="_blank">
+                    <i class="ri-discord-fill"></i>
+                    ZALOGUJ
+                </a>
+                <a href="#" class="btn-play" id="connectBtn">
+                    POŁĄCZ
+                    <i class="ri-play-fill"></i>
+                </a>
+            </div>
+
+            <button class="nav-toggle" id="navToggle">
+                <i class="ri-menu-line"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Social Sidebar -->
+    <div class="social-sidebar">
+        <a href="https://discord.gg/regnum" target="_blank" class="social-link">
+            <i class="ri-discord-fill"></i>
+        </a>
+        <a href="https://youtube.com/@regnum" target="_blank" class="social-link">
+            <i class="ri-youtube-fill"></i>
+        </a>
+        <a href="https://tiktok.com/@regnum" target="_blank" class="social-link">
+            <i class="ri-tiktok-fill"></i>
+        </a>
+        <a href="https://instagram.com/regnum" target="_blank" class="social-link">
+            <i class="ri-instagram-fill"></i>
+        </a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="start">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="assets/videos/hero-bg.mp4" type="video/mp4">
+            </video>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">REGNUM</h1>
+            <p class="hero-subtitle">Zanurz się w świecie nieograniczonych możliwości.</p>
+            <p class="hero-description">
+                Twórz własne historie, buduj imperium i dołącz do społeczności,<br>
+                która zmienia zasady gry. <span class="highlight">Twoja przygoda zaczyna się tutaj.</span>
+            </p>
+            
+            <div class="scroll-indicator">
+                <i class="ri-mouse-line"></i>
+                <span>PRZEWIŃ</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="o-nas">
+        <div class="container">
+            <div class="section-badge">O NAS</div>
+            <h2 class="section-title">WITAJ W</h2>
+            <h3 class="section-subtitle">LOS SANTOS</h3>
+            <p class="section-tagline">TWOJE MIASTO. TWOJE ZASADY.</p>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-highlight">REGNUM</p>
+                    <p>to nie tylko serwer – to drugie życie w świecie bez ograniczeń.</p>
+                    <p>Zostań gangsterem, policjantem, biznesmenem lub kimkolwiek chcesz. Ulice Los Santos czekają na Ciebie.</p>
+                </div>
+
+                <div class="server-stats">
+                    <div class="stat-card">
+                        <i class="ri-user-line"></i>
+                        <div class="stat-info">
+                            <span class="stat-label">ONLINE TERAZ</span>
+                            <span class="stat-value" id="onlinePlayers">0/200</span>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <i class="ri-group-line"></i>
+                        <div class="stat-info">
+                            <span class="stat-label">WSZYSTKICH GRACZY</span>
+                            <span class="stat-value">15000+</span>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <i class="ri-code-s-slash-line"></i>
+                        <div class="stat-info">
+                            <span class="stat-label">SKRYPTÓW</span>
+                            <span class="stat-value">150+</span>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <i class="ri-calendar-check-line"></i>
+                        <div class="stat-info">
+                            <span class="stat-label">UPTIME</span>
+                            <span class="stat-value">99%</span>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <i class="ri-time-line"></i>
+                        <div class="stat-info">
+                            <span class="stat-label">LAT ONLINE</span>
+                            <span class="stat-value">5+</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="ri-money-dollar-circle-line"></i>
+                        </div>
+                        <h4>REALISTYCZNA EKONOMIA</h4>
+                        <p>Zarabiaj, inwestuj, buduj imperium</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="ri-car-line"></i>
+                        </div>
+                        <h4>500+ POJAZDÓW</h4>
+                        <p>Sportowe auta, motory, łodzie, helikoptery</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="ri-team-line"></i>
+                        </div>
+                        <h4>AKTYWNE FRAKCJE</h4>
+                        <p>Gangi, policja, EMS, mechanicy i więcej</p>
+                    </div>
+                </div>
+
+                <div class="cta-buttons">
+                    <a href="#podania" class="btn-primary">
+                        <i class="ri-play-fill"></i>
+                        GRAJ TERAZ
+                    </a>
+                    <a href="https://discord.gg/regnum" class="btn-secondary" target="_blank">
+                        <i class="ri-discord-fill"></i>
+                        DISCORD
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Systems Section -->
+    <section class="systems-section" id="systemy">
+        <div class="container">
+            <div class="section-badge">SYSTEMY</div>
+            <h2 class="section-title">ODKRYJ</h2>
+            <h3 class="section-subtitle">NASZE SYSTEMY</h3>
+            <p class="section-tagline">SETKI UNIKALNYCH FUNKCJI</p>
+
+            <div class="systems-grid">
+                <div class="system-card featured">
+                    <div class="system-badge">GŁÓWNY SYSTEM</div>
+                    <div class="system-icon">
+                        <i class="ri-money-dollar-circle-line"></i>
+                    </div>
+                    <h4>ZAAWANSOWANA EKONOMIA</h4>
+                    <p>Realistyczna ekonomia z dynamicznym rynkiem, giełdą, systemem bankowym i setkami sposób na zarabianie.</p>
+                    <ul class="system-features">
+                        <li><i class="ri-check-line"></i> DYNAMICZNE CENY</li>
+                        <li><i class="ri-check-line"></i> SYSTEM KREDYTÓW</li>
+                        <li><i class="ri-check-line"></i> WŁASNE BIZNESY</li>
+                        <li><i class="ri-check-line"></i> GIEŁDA</li>
+                    </ul>
+                </div>
+
+                <div class="system-card">
+                    <div class="system-icon">
+                        <i class="ri-team-line"></i>
+                    </div>
+                    <div class="system-count">25+ FRAKCJI</div>
+                    <p>Policja, EMS, gangi i więcej</p>
+                </div>
+
+                <div class="system-card">
+                    <div class="system-icon">
+                        <i class="ri-home-4-line"></i>
+                    </div>
+                    <div class="system-count">500+ NIERUCHOMOŚCI</div>
+                    <p>Domy, apartamenty, garaże</p>
+                </div>
+
+                <div class="system-card">
+                    <div class="system-icon">
+                        <i class="ri-car-line"></i>
+                    </div>
+                    <div class="system-count">300+ POJAZDÓW</div>
+                    <p>Auta, motory, łodzie, helikoptery</p>
+                </div>
+
+                <div class="system-card">
+                    <div class="system-icon">
+                        <i class="ri-briefcase-line"></i>
+                    </div>
+                    <div class="system-count">40+ ZAWODÓW</div>
+                    <p>Legalne i nielegalne prace</p>
+                </div>
+
+                <div class="system-card">
+                    <div class="system-icon">
+                        <i class="ri-store-2-line"></i>
+                    </div>
+                    <div class="system-count">200+ ITEMÓW</div>
+                    <p>Rozbudowany system inventory</p>
+                </div>
+
+                <div class="system-card">
+                    <div class="system-icon">
+                        <i class="ri-map-pin-line"></i>
+                    </div>
+                    <div class="system-count">100+ MLO</div>
+                    <p>Unikalne lokacje i wnętrza</p>
+                </div>
+            </div>
+
+            <div class="crime-system">
+                <div class="crime-icon">
+                    <i class="ri-skull-2-line"></i>
+                </div>
+                <div class="crime-content">
+                    <h4>SYSTEM PRZESTĘPCZOŚCI</h4>
+                    <p>Rozbudowany dark market, gangi, napady, przemyt i wiele więcej nielegalnych aktywności czekających na odkrycie.</p>
+                </div>
+            </div>
+
+            <div class="additional-systems">
+                <h4>I WIELE WIĘCEJ</h4>
+                <div class="systems-tags">
+                    <span class="tag"><i class="ri-shirt-line"></i> CUSTOMOWE UBRANIA</span>
+                    <span class="tag"><i class="ri-phone-line"></i> SYSTEM TELEFONÓW</span>
+                    <span class="tag"><i class="ri-voice-recognition-line"></i> VOICE CHAT</span>
+                    <span class="tag"><i class="ri-shopping-bag-line"></i> MAGAZYNY</span>
+                    <span class="tag"><i class="ri-scales-3-line"></i> SYSTEM SĄDOWY</span>
+                    <span class="tag"><i class="ri-ship-line"></i> ZAAWANSOWANE EMS</span>
+                    <span class="tag"><i class="ri-bike-line"></i> MOTOCYKLE</span>
+                    <span class="tag"><i class="ri-flight-takeoff-line"></i> LOTNICTWO</span>
+                    <span class="tag"><i class="ri-ship-2-line"></i> ŁODZIE</span>
+                    <span class="tag"><i class="ri-music-2-line"></i> SYSTEM MUZYKI</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Getting Started Section -->
+    <section class="getting-started" id="jak-zaczac">
+        <div class="container">
+            <div class="section-badge">JAK ZACZĄĆ</div>
+            <h2 class="section-title">DOŁĄCZ DO GRY W</h2>
+            <h3 class="section-subtitle">3 KROKACH</h3>
+            <p class="section-tagline">TO NAPRAWDĘ TAKIE PROSTE</p>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <i class="ri-download-cloud-line"></i>
+                    </div>
+                    <h4>POBIERZ FIVEM</h4>
+                    <p>Pobierz i zainstaluj klienta FiveM. Potrzebujesz oryginalnej kopii GTA V.</p>
+                    <a href="https://fivem.net" class="step-link" target="_blank">
+                        POBIERZ <i class="ri-arrow-right-line"></i>
+                    </a>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <i class="ri-discord-fill"></i>
+                    </div>
+                    <h4>DOŁĄCZ NA DISCORD</h4>
+                    <p>Zweryfikuj konto i zapoznaj się z regulaminem serwera.</p>
+                    <a href="https://discord.gg/regnum" class="step-link" target="_blank">
+                        DISCORD <i class="ri-arrow-right-line"></i>
+                    </a>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <i class="ri-play-fill"></i>
+                    </div>
+                    <h4>ROZPOCZNIJ GRĘ</h4>
+                    <p>Połącz się z serwerem i stwórz swoją unikalną postać!</p>
+                    <button class="step-link" id="connectBtn2">
+                        GRAJ <i class="ri-play-fill"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="help-box">
+                <div class="help-icon">
+                    <i class="ri-question-line"></i>
+                </div>
+                <div class="help-content">
+                    <h5>POTRZEBUJESZ POMOCY?</h5>
+                    <p>Napisz na naszym Discordzie – odpowiadamy w 5 minut!</p>
+                </div>
+                <a href="#" class="btn-help">
+                    <i class="ri-arrow-right-line"></i>
+                    ROZPOCZNIJ PRZYGODĘ
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section" id="ekipa">
+        <div class="container">
+            <div class="section-badge">EKIPA</div>
+            <h2 class="section-title">POZNAJ NAS</h2>
+            <h3 class="section-subtitle">ADMINISTRACJA</h3>
+            <p class="section-tagline">ZESPÓŁ 24/7</p>
+
+            <div class="team-owner">
+                <div class="owner-card">
+                    <div class="owner-avatar">
+                        <img src="assets/images/team/owner.png" alt="Owner">
+                        <div class="owner-badge">
+                            <i class="ri-crown-fill"></i>
+                        </div>
+                    </div>
+                    <div class="owner-role">OWNER</div>
+                    <h4>WŁAŚCICIEL</h4>
+                    <p>Założyciel i główny administrator serwera</p>
+                </div>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <img src="assets/images/team/avatar1.png" alt="Admin">
+                        <div class="member-status online"></div>
+                    </div>
+                    <div class="member-role co-owner">CO-OWNER</div>
+                    <h5>ADMIN1</h5>
+                    <p>Współzarządza serwerem</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <img src="assets/images/team/avatar2.png" alt="Admin">
+                        <div class="member-status online"></div>
+                    </div>
+                    <div class="member-role head-admin">HEAD ADMIN</div>
+                    <h5>ADMIN2</h5>
+                    <p>Kieruje zespołem administracji</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <img src="assets/images/team/avatar3.png" alt="Developer">
+                        <div class="member-status"></div>
+                    </div>
+                    <div class="member-role developer">DEVELOPER</div>
+                    <h5>DEV1</h5>
+                    <p>Rozwija i utrzymuje serwer</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <img src="assets/images/team/avatar4.png" alt="Admin">
+                        <div class="member-status online"></div>
+                    </div>
+                    <div class="member-role admin">ADMIN</div>
+                    <h5>ADMIN3</h5>
+                    <p>Administruje serwerem</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <img src="assets/images/team/avatar5.png" alt="Moderator">
+                        <div class="member-status online"></div>
+                    </div>
+                    <div class="member-role moderator">MODERATOR</div>
+                    <h5>MOD1</h5>
+                    <p>Moderuje społeczność</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <img src="assets/images/team/avatar6.png" alt="Support">
+                        <div class="member-status online"></div>
+                    </div>
+                    <div class="member-role support">SUPPORT</div>
+                    <h5>SUPPORT1</h5>
+                    <p>Pomaga graczom</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Applications Section -->
+    <section class="applications-section" id="podania">
+        <div class="container">
+            <div class="section-badge recruitment">REKRUTACJA OTWARTA</div>
+            <h2 class="section-title">DOŁĄCZ DO NAS</h2>
+            <h3 class="section-subtitle">PODANIA</h3>
+            <p class="section-tagline">WYBIERZ SWOJĄ FRAKCJĘ</p>
+
+            <div class="applications-grid">
+                <div class="faction-card">
+                    <div class="faction-status open">● OTWARTE</div>
+                    <div class="faction-icon lspd">
+                        <i class="ri-shield-line"></i>
+                    </div>
+                    <h4>POLICJA LSPD</h4>
+                    <p>Dołącz do Los Santos Police Department i dbaj o porządek w mieście.</p>
+                    <div class="faction-meta">
+                        <span><i class="ri-user-line"></i> Min. 16 lat</span>
+                        <span><i class="ri-time-line"></i> Min. 20h gry</span>
+                    </div>
+                    <div class="faction-requirement">
+                        <i class="ri-mic-line"></i> Mikrofon
+                    </div>
+                    <button class="btn-apply" data-faction="lspd">
+                        APLIKUJ <i class="ri-arrow-right-line"></i>
+                    </button>
+                </div>
+
+                <div class="faction-card">
+                    <div class="faction-status open">● OTWARTE</div>
+                    <div class="faction-icon ems">
+                        <i class="ri-heart-pulse-line"></i>
+                    </div>
+                    <h4>POGOTOWIE EMS</h4>
+                    <p>Ratuj życie mieszkańców Los Santos jako ratownik medyczny.</p>
+                    <div class="faction-meta">
+                        <span><i class="ri-user-line"></i> Min. 16 lat</span>
+                        <span><i class="ri-time-line"></i> Min. 15h gry</span>
+                    </div>
+                    <div class="faction-requirement">
+                        <i class="ri-mic-line"></i> Mikrofon
+                    </div>
+                    <button class="btn-apply" data-faction="ems">
+                        APLIKUJ <i class="ri-arrow-right-line"></i>
+                    </button>
+                </div>
+
+                <div class="faction-card">
+                    <div class="faction-status open">● OTWARTE</div>
+                    <div class="faction-icon mechanic">
+                        <i class="ri-tools-line"></i>
+                    </div>
+                    <h4>MECHANIK LSC</h4>
+                    <p>Naprawiaj pojazdy i pomagaj kierowcom w potrzebie.</p>
+                    <div class="faction-meta">
+                        <span><i class="ri-user-line"></i> Min. 14 lat</span>
+                        <span><i class="ri-time-line"></i> Min. 10h gry</span>
+                    </div>
+                    <div class="faction-requirement recommended">
+                        <i class="ri-checkbox-circle-line"></i> Zalecany
+                    </div>
+                    <button class="btn-apply" data-faction="mechanic">
+                        APLIKUJ <i class="ri-arrow-right-line"></i>
+                    </button>
+                </div>
+
+                <div class="faction-card closed">
+                    <div class="faction-status closed-status">ZAMKNIĘTE</div>
+                    <div class="faction-icon admin">
+                        <i class="ri-user-settings-line"></i>
+                    </div>
+                    <h4>ADMINISTRACJA</h4>
+                    <p>Dołącz do zespołu administracyjnego i pomagaj w zarządzaniu.</p>
+                    <div class="faction-meta">
+                        <span><i class="ri-user-line"></i> Min. 18 lat</span>
+                        <span><i class="ri-time-line"></i> Min. 100h gry</span>
+                    </div>
+                    <div class="faction-requirement">
+                        <i class="ri-star-line"></i> Wymagany
+                    </div>
+                    <button class="btn-apply" disabled>
+                        <i class="ri-lock-line"></i> NIEDOSTĘPNE
+                    </button>
+                </div>
+            </div>
+
+            <div class="application-help">
+                <i class="ri-information-line"></i>
+                <span>Masz pytania dotyczące rekrutacji? Napisz do nas!</span>
+                <a href="https://discord.gg/regnum" target="_blank">
+                    <i class="ri-discord-fill"></i> DISCORD
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <h2 class="section-title">FAQ</h2>
+            <p class="section-tagline">CZĘSTO ZADAWANE PYTANIA</p>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <i class="ri-message-3-line"></i>
+                        <span>Czy serwer jest darmowy?</span>
+                        <i class="ri-add-line"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Tak! Gra na serwerze REGNUM jest całkowicie darmowa. Nie pobieramy żadnych opłat za dostęp.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <i class="ri-gamepad-line"></i>
+                        <span>Jakie są wymagania do gry?</span>
+                        <i class="ri-add-line"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Potrzebujesz oryginalnej kopii GTA V oraz klienta FiveM. Minimalne wymagania to te same co dla GTA V.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <i class="ri-team-line"></i>
+                        <span>Jak mogę dołączyć do frakcji?</span>
+                        <i class="ri-add-line"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Przejdź do sekcji "Podania", wybierz interesującą Cię frakcję i wypełnij formularz rekrutacyjny. Twoje podanie zostanie rozpatrzone przez administrację.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <i class="ri-user-add-line"></i>
+                        <span>Czy mogę grać z znajomymi?</span>
+                        <i class="ri-add-line"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Oczywiście! Zachęcamy do wspólnej gry. Możecie stworzyć gang, firmę lub po prostu spędzać czas razem w Los Santos.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <i class="ri-question-line"></i>
+                        <span>Co to jest RolePlay?</span>
+                        <i class="ri-add-line"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>RolePlay to odgrywanie roli. Tworzysz postać z własną historią i wcielasz się w nią, odgrywając realistyczne sytuacje życia codziennego w wirtualnym świecie.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <i class="ri-headphone-line"></i>
+                        <span>Gdzie mogę zgłosić problem?</span>
+                        <i class="ri-add-line"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Najlepiej na naszym serwerze Discord w dedykowanym kanale #support. Nasz zespół pomoże Ci rozwiązać każdy problem!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-icon">
+                <i class="ri-gamepad-line"></i>
+            </div>
+            <h2>GOTOWY NA PRZYGODĘ?</h2>
+            <h3>Dołącz do <span class="highlight">REGNUM</span> już dziś</h3>
+            <p>Tysiące graczy czeka na Ciebie w Los Santos!</p>
+            <div class="cta-buttons">
+                <button class="btn-primary large" id="connectBtn3">
+                    <i class="ri-play-fill"></i>
+                    GRAJ TERAZ
+                </button>
+                <a href="https://discord.gg/regnum" class="btn-secondary large" target="_blank">
+                    <i class="ri-discord-fill"></i>
+                    DISCORD
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon">R</div>
+                        <div class="logo-text">
+                            <span class="logo-name">REGNUM</span>
+                            <span class="logo-subtitle">FIVEM ROLEPLAY</span>
+                        </div>
+                    </div>
+                    <p>Najlepszy polski serwer FiveM RolePlay.<br>Dołącz do nas i przeżyj niesamowitą przygodę w Los Santos!</p>
+                    <div class="footer-social">
+                        <a href="https://discord.gg/regnum" target="_blank"><i class="ri-discord-fill"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>NAWIGACJA</h4>
+                        <a href="#start">Start</a>
+                        <a href="#o-nas">O nas</a>
+                        <a href="#systemy">Systemy</a>
+                        <a href="#ekipa">Ekipa</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>SPOŁECZNOŚĆ</h4>
+                        <a href="https://discord.gg/regnum" target="_blank">Discord</a>
+                        <a href="#" target="_blank">Forum</a>
+                        <a href="#" target="_blank">Sklep</a>
+                        <a href="#" target="_blank">Support</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>INFORMACJE</h4>
+                        <a href="#regulamin">Regulamin</a>
+                        <a href="#">Polityka prywatności</a>
+                        <a href="#">Status serwera</a>
+                        <a href="#">Kontakt</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="server-status">
+                    <span class="status-dot offline" id="serverStatus"></span>
+                    <span id="serverStatusText">OFFLINE 0/200</span>
+                </div>
+                <p>© 2026 REGNUM. Wszelkie prawa zastrzeżone.</p>
+                <p class="powered-by">POWERED BY <strong>REGNUM</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Application Modal -->
+    <div class="modal" id="applicationModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">
+                <i class="ri-close-line"></i>
+            </button>
+            
+            <div class="modal-header">
+                <div class="modal-icon" id="modalIcon">
+                    <i class="ri-shield-line"></i>
+                </div>
+                <h3 id="modalTitle">POLICJA LSPD</h3>
+                <p>Wypełnij formularz rekrutacyjny</p>
+            </div>
+
+            <div class="auth-required" id="authRequired">
+                <div class="auth-icon">
+                    <i class="ri-discord-fill"></i>
+                </div>
+                <h4>Zaloguj się</h4>
+                <p>Aby złożyć podanie, musisz być zalogowany przez Discord.</p>
+                <a href="https://discord.gg/regnum" class="btn-discord" target="_blank">
+                    <i class="ri-discord-fill"></i>
+                    Zaloguj przez Discord
+                </a>
+            </div>
+
+            <form class="application-form" id="applicationForm" style="display: none;">
+                <div class="form-group">
+                    <label>1. Ile masz lat? <span class="required">*</span></label>
+                    <input type="number" required placeholder="Wpisz liczbę...">
+                </div>
+
+                <div class="form-group">
+                    <label>2. Ile godzin spędziłeś na serwerze? <span class="required">*</span></label>
+                    <input type="number" required placeholder="Wpisz liczbę...">
+                </div>
+
+                <div class="form-group">
+                    <label>3. Dlaczego chcesz zostać [frakcją]? <span class="required">*</span></label>
+                    <textarea required rows="5" placeholder="Wpisz odpowiedź..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" id="cancelForm">Anuluj</button>
+                    <button type="submit" class="btn-primary">
+                        <i class="ri-send-plane-fill"></i>
+                        Wyślij podanie
+                    </button>
+                </div>
+            </form>
+
+            <div class="logged-in-view" id="loggedInView" style="display: none;">
+                <div class="user-info">
+                    <img src="assets/images/team/avatar1.png" alt="User" class="user-avatar">
+                    <div>
+                        <h5>Username</h5>
+                        <p>Zalogowano przez Discord</p>
+                    </div>
+                </div>
+
+                <div class="user-stats">
+                    <div class="stat">
+                        <span class="stat-value">0</span>
+                        <span class="stat-label">PODANIA</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">0</span>
+                        <span class="stat-label">PRZYJĘTE</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">0</span>
+                        <span class="stat-label">OCZEKUJE</span>
+                    </div>
+                </div>
+
+                <h4>DOSTĘPNE FRAKCJE</h4>
+                
+                <div class="available-factions">
+                    <div class="faction-option">
+                        <div class="faction-icon-small lspd">
+                            <i class="ri-shield-line"></i>
+                        </div>
+                        <div class="faction-info">
+                            <h5>Policja LSPD</h5>
+                            <p>Dołącz do Los Santos Police Department i dbaj o porządek w mieście.</p>
+                            <div class="faction-meta-small">
+                                <span><i class="ri-user-line"></i> 21/50 miejsc</span>
+                                <span class="status-badge open"><i class="ri-checkbox-circle-fill"></i> Otwarte</span>
+                            </div>
+                        </div>
+                        <button class="btn-apply-small">
+                            APLIKUJ <i class="ri-arrow-right-line"></i>
+                        </button>
+                    </div>
+
+                    <div class="faction-option">
+                        <div class="faction-icon-small ems">
+                            <i class="ri-heart-pulse-line"></i>
+                        </div>
+                        <div class="faction-info">
+                            <h5>Pogotowie EMS</h5>
+                            <p>Ratuj życie mieszkańców Los Santos jako ratownik medyczny.</p>
+                            <div class="faction-meta-small">
+                                <span><i class="ri-user-line"></i> 12/30 miejsc</span>
+                                <span class="status-badge open"><i class="ri-checkbox-circle-fill"></i> Otwarte</span>
+                            </div>
+                        </div>
+                        <button class="btn-apply-small">
+                            APLIKUJ <i class="ri-arrow-right-line"></i>
+                        </button>
+                    </div>
+
+                    <div class="faction-option">
+                        <div class="faction-icon-small mechanic">
+                            <i class="ri-tools-line"></i>
+                        </div>
+                        <div class="faction-info">
+                            <h5>Mechanik LSC</h5>
+                            <p>Naprawiaj pojazdy i pomagaj kierowcom w potrzebie.</p>
+                            <div class="faction-meta-small">
+                                <span><i class="ri-user-line"></i> 8/25 miejsc</span>
+                                <span class="status-badge open"><i class="ri-checkbox-circle-fill"></i> Otwarte</span>
+                            </div>
+                        </div>
+                        <button class="btn-apply-small">
+                            APLIKUJ <i class="ri-arrow-right-line"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
